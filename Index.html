@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav class="fixed top-0 left-0 w-full bg-white shadow-md z-50 ">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-2xl font-bold text-orange-500">Psycho Dev</a>
+
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-gray-700 hover:text-orange-500 transition duration-300 ">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-orange-500 transition duration-300 ">About</a>
+                    <a href="#skills" class="text-gray-700 hover:text-orange-500 transition duration-300 ">Skills</a>
+                    <a href="#projects" class="text-gray-700 hover:text-orange-500 transition duration-300 ">Projects</a>
+                    <a href="#contact" class="text-gray-700 hover:text-orange-500 transition duration-300 ">Contact</a>
+
+                    <a href="#contact" class="bg-orange-500 text-white px-5 py-2 roundeed-lg hover:bg-orange-600 transition duration-300 rounded-xl">Hire Me</a>
+                </div>
+
+                <button id="menuBtn" class="md:hidden text-gray-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="size-6 text-orange-600">
+                     <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden py-4 space-y-4">
+                <div class="flex flex-col gap-4 text-center bg-orange-300 rounded-xl p-4 z-50">
+                    <a href="#home" class=" font-semibold text-gray-700 ">Home</a>
+                    <a href="#about" class="font-semibold text-gray-700 ">About</a>
+                    <a href="#skills" class="font-semibold text-gray-700 ">Skills</a>
+                    <a href="#projects" class="font-semibold text-gray-700 ">Projects</a>
+                    <a href="#contact" class="font-semibold text-gray-700 ">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <section id="home" class=" flex items-center pt-25 lg:pt-50  bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 items-center gap-30 ">
+            <div class="space-y-6 text-center animate-soft-pulse">
+                <span class="inline-block w-fit bg-orange-100 text-orange-500 px-4 py-2 rounded-full font-medium">Web Developer</span>
+
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-800 leading-tight">Hi, I'm <span class="text-orange-500">Psycho</span></h1>
+
+                <p class="text-gray-600 text-lg leading-relaxed">I create responsive and modern website using HTML, <br> Tailwind CSS and JavaScript.</p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center ">
+                    <a href="#projects" class="bg-orange-500 text-white px-6 py-3 rounded-lg hover:bg-orange-600 transition duration-300 hover:-translate-y-1">View Projects</a>
+
+                    <a href="#contact" class="bg-orange-500 text-white px-6 py-3 rounded-lg hover:bg-orange-600 transition duration-300 hover:-translate-y-1">Contact Me</a>
+                </div>
+            </div>
+
+            <div class="flex justify-center items-center -mt-15 lg:mt-0">
+                <div class="relative animate-soft-bounce ">
+                    <div class="w-72 h-72 md:w-96 md:h-96 rounded-full p-1 border-4 border-orange-500 shadow-xl">
+                      <img src="https://images.unsplash.com/photo-1615109398623-88346a601842?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="profile" class="w-full h-full object-cover rounded-full">
+                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="pt-25 lg:pt-20 pb-10 bg-gray-50">
+         <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-8 lg:mb-20">
+                <h2 class="text-4xl font-bold text-gray-800">About <span class="text-orange-500">Me</span></h2>
+
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Passinate web developer focused on creating responsive, modern and user-friendly websites.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="flex justify-center ">
+                    <div class="overflow-hidden rounded-2xl shadow-xl hover:scale-105 transition duration-500">
+                        <img src="https://plus.unsplash.com/premium_photo-1689565611422-b2156cc65e47?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-full max-w-md">
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <h3 class="text-3xl font-bold text-gray-800">Frontend Developer</h3>
+
+                    <p class="text-gray-600 leading-relaxed">I build clean, responsive and interactive websites using HTML, Tailwind CSS and JavaScript. I enjoy transforming ideas into beautiful digitals experience. </p>
+
+                    <p class="text-gray-600 leading-relaxed">My focus is creating fast. modern and user-friendly interfaces that work perfectly across all devices.</p>
+
+                   <div class="grid grid-cols-2 gap-4 ">
+                       <div class="bg-white p-5 rounded-xl shadow-md hover:-translate-y-2 transition duration-300">
+                           <h4 class="text-3xl font-bold text-orange-500 ">10+</h4>
+
+                           <p class="text-gray-600">Projects</p>
+
+                       </div>
+
+                       <div class="bg-white p-5 rounded-xl shadow-md hover:-translate-y-2 transition duration-300">
+                            <h4 class="text-3xl font-bold text-orange-500 ">1+</h4>
+
+                             <p class="text-gray-600">Years Learning</p>
+                        </div>
+                   </div>
+
+                   <a href="#contact" class="inline-block bg-orange-500 text-white px-6 py-3 rounded-xl hover:bg-orange-600 transition duration-300">Let's Talk</a>
+                </div>
+            </div>
+         </div>
+    </section>
+
+
+
+    <section id="skills" class="pt-25 lg:pt-20 pb-10 bg-white ">
+        <div class="max-w-7xl mx-auto px-6 ">
+            <div class="text-center mb-8 lg:mb-20">
+                <h2 class="text-4xl font-bold text-gray-800"><span class="text-orange-500">Skills</span></h2>
+
+                <p class="text-gray-600mt-4 max-w-2xl mx-auto">Technologies and tools I use to build modern website.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl hover:-transalte-y-3 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1621839673705-6617adf9e890?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-10 h-10 rounded-full mb-4 object-cover">
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">HTML</h3>
+                    <p class="text-gray-600">Semantic and SEO friendly website structures.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl hover:-transalte-y-3 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://plus.unsplash.com/premium_photo-1720287601246-aff81da43707?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-10 h-10 rounded-full mb-4 object-cover">
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">CSS</h3>
+                    <p class="text-gray-600">Responsive layouts and modern styling.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl hover:-transalte-y-3 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://media.istockphoto.com/id/1412967531/photo/3d-programmer-pc-illustration-side-view.jpg?s=1024x1024&w=is&k=20&c=9LDi095t0LVqicgJTeg2Qgee45Uf5s_KEgBNLGu5wZI=" alt=""
+                        class="w-10 h-10 rounded-full mb-4 object-cover">
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">javaScript</h3>
+                    <p class="text-gray-600">Interactive and dynamic web experience.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl hover:-transalte-y-3 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://media.istockphoto.com/id/1481842029/photo/3d-computer-monitor-and-program-code-development-web-coding-concept-website-programming.jpg?s=1024x1024&w=is&k=20&c=62aYaxygPXSFZWrIwzl21vhwoToHRgqNxWPeUedDYWI=" alt=""
+                        class="w-10 h-10 rounded-full mb-4 object-cover">
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Tailwind CSS</h3>
+                    <p class="text-gray-600">Fast, stylish and efficient UI development.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl hover:-transalte-y-3 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://plus.unsplash.com/premium_photo-1720287601372-afd0a3c49e26?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-10 h-10 rounded-full mb-4 object-cover">
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">React </h3>
+                    <p class="text-gray-600">Building reusable and scalable components.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl hover:-transalte-y-3 transition duration-300">
+                    <div class="overflow-hidden">
+                        <img src="https://plus.unsplash.com/premium_photo-1720287601920-ee8c503af775?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-10 h-10 rounded-full mb-4 object-cover">
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Git & Github</h3>
+                    <p class="text-gray-600">Version control and project collabration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="projects" class="pt-25 lg:pt-20 pb-10 bg-gray-50">
+          <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-8 lg:mb-16 ">
+                <h2 class="text-4xl font-bold text text-gray-800">My <span class="text-orange-500">Projects</span></h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Some of my recent projects built using HTML, Tailwind CSS and javaScript.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:-translate-y-2 transition duration-300">
+                    <div class="overflow-hidden ">
+                        <img src="https://plus.unsplash.com/premium_photo-1720287601920-ee8c503af775?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-full h-56 object-cover hover:scale-115 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 ">Portfolio Website</h3>
+                        <p class="text-gray-600 mb-5">
+                            Modern responsive website using Tailwind CSS.
+                        </p>
+                        <div class="flex gap-3">
+                            <a href="#" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition">Live Demo</a>
+                            <a href="#" class="border border-orange-500 text-orange-500 px-4 py-2 rounded-lg hover:bg-orange-500 hover:text-white transition">Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:-translate-y-2 transition duration-300">
+                    <div class="overflow-hidden ">
+                        <img src="https://plus.unsplash.com/premium_photo-1720008915560-e7e723c0bfc8?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-full h-56 object-cover hover:scale-115 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 ">Landing Page</h3>
+                        <p class="text-gray-600 mb-5">
+                            Fully responsive business landing page design.
+                        </p>
+                        <div class="flex gap-3">
+                            <a href="#" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition">Live Demo</a>
+                            <a href="#" class="border border-orange-500 text-orange-500 px-4 py-2 rounded-lg hover:bg-orange-500 hover:text-white transition">Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:-translate-y-2 transition duration-300">
+                    <div class="overflow-hidden ">
+                        <img src="https://plus.unsplash.com/premium_photo-1719930117885-0a0b2c65eb64?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""
+                        class="w-full h-56 object-cover hover:scale-115 transition duration-300">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3 ">E-Commerce UI</h3>
+                        <p class="text-gray-600 mb-5">
+                            Clean and modern e-commerce frontend interface.
+                        </p>
+                        <div class="flex gap-3">
+                            <a href="#" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition">Live Demo</a>
+                            <a href="#" class="border border-orange-500 text-orange-500 px-4 py-2 rounded-lg hover:bg-orange-500 hover:text-white transition">Code</a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+          </div>
+    </section>
+
+
+    <section id="contact" class="pt-25 lg:pt-20 pb-10 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 ">Contact <span class="text-orange-500">Me</span></h2>
+                <p class="text-gray-600 mt-4 ">let's work together on your next projects</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 ">
+                <div class="space-y-6">
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-md hover:-translate-y-2 transition duration-300">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Email</h3>
+                        <p class="text-gray-600">psycho@test.com</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-md hover:-translate-y-2 transition duration-300">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Phone</h3>
+                        <p  class="text-gray-600">+91 98765 43210</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-md hover:-translate-y-2 transition duration-300">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Location</h3>
+                        <p  class="text-gray-600">Delhi, India</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2">
+                    <form action="" 
+                    class="bg-gray-50 p-8 rounded-2xl shadow-md">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6 lg:h-[295px]">
+                            <input type="text"
+                            placeholder="Your Name"
+                            class="w-full lg:text-2xl border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+
+                            <input type="email"
+                            placeholder="Your Email"
+                            class="w-full lg:text-2xl border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+
+                            <input type="text"
+                            placeholder="Subject"
+                            class="w-full lg:text-2xl border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+
+                            <input type="text"
+                            placeholder="Your Message"
+                            class="w-full lg:text-2xl border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+
+                            <button type="submit" class="bg-orange-500 lg:text-2xl text-white px-8 py-3 rounded-lg hover:bg-orange-600 hover:-translate-y-1 transition duration-300">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
+                <div >
+                    <h2 class="text-3xl font-bold text-orange-500 mb-4">Psycho Dev</h2>
+                    <p class="text-gray-400 leading-relaxed">Frontend Developer Passinate about building modern, reponsive and user-friendly websites</p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-semibold mb-4">Quick LInks</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-orange-500 transition">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-orange-500 transition">About</a></li>
+                        <li><a href="#skills" class="text-gray-400 hover:text-orange-500 transition">Skills</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-orange-500 transition">Projects</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-orange-500 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div >
+                    <h3 class="text-xl font-semibold mb-4">Follow Me</h3>
+                    <div class="flex gap-4">
+                        <a href="#"
+                          class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-500 transition duration-300">
+                          <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="#"
+                          class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-500 transition duration-300">
+                          <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="#"
+                          class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-500 transition duration-300">
+                          <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#"
+                          class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-orange-500 transition duration-300">
+                          <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-6 text-center">
+                <p>
+                    &copy; 2026 Psycho dev. All Rights Reserved. 
+                </p>
+            </div>
+        </div>
+
+        <button>
+            <div></div>
+        </button>
+    </footer>
+
+
+    
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="script.js"></script>
+</body>
+</html>
